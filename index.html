@@ -6,7 +6,7 @@
         <!-- <link rel="icon" href="icon512.png"> -->
         <title>20260104_wasm_host</title>
     </head>
-    <script src="wasm_exec.js?v=gamecenter-20261127"></script>
+    <script src="wasm_exec.js?v=gamecenter-20261127-2"></script>
     <script>
     // Polyfill
     if (!WebAssembly.instantiateStreaming) {
@@ -17,7 +17,7 @@
     }
     
     const go = new Go();
-    WebAssembly.instantiateStreaming(fetch("yokemen.wasm?v=gamecenter-20261127"), go.importObject).then(result => {
+    WebAssembly.instantiateStreaming(fetch("yokemen.wasm?v=gamecenter-20261127-2"), go.importObject).then(result => {
         go.run(result.instance);
     });
     </script>
